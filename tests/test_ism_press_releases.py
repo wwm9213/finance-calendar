@@ -1,4 +1,4 @@
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 
 import pytest
 import requests
@@ -75,7 +75,7 @@ def test_wire_fetch_keeps_one_success_if_other_series_fails_or_is_stale(monkeypa
             return release("Services", day="Wednesday, November 4, 2026")
         raise AssertionError(url)
 
-    monkeypatch.setattr(ism, "_get_wire_html", get_text)
+    monkeypatch.setattr(ism, "_get_release_html", get_text)
     with requests.Session() as session:
         events, errors = ism.fetch_ism_press_releases(
             session, ism_only(), kinds=set(ism.ISM_KINDS), today=NOW.date(),
@@ -85,7 +85,7 @@ def test_wire_fetch_keeps_one_success_if_other_series_fails_or_is_stale(monkeypa
     assert len(calls) == 3
 
 
-def test_partial_official_table_uses_wire_only_for_missing_series(monkeypatch):
+def test_press_reports_are_checked_even_when_the_table_has_upcoming_dates(monkeypatch):
     table = """<table><tr><th>Month</th><th>Manufacturing PMI</th><th>Services PMI</th></tr>
     <tr><td>December 2026</td><td>1</td><td></td></tr></table>"""
     service = ism.parse_ism_wire_release(
@@ -94,7 +94,7 @@ def test_partial_official_table_uses_wire_only_for_missing_series(monkeypatch):
     monkeypatch.setattr(macro, "get_text", lambda *_a, **_kw: table)
 
     def wire(_session, _config, *, kinds, today):
-        assert kinds == {"ism_services"}
+        assert kinds == {"ism_manufacturing", "ism_services"}
         assert today == NOW.date()
         return [service], []
 
@@ -105,16 +105,109 @@ def test_partial_official_table_uses_wire_only_for_missing_series(monkeypatch):
     assert dec == {"ism_manufacturing": ism.ISM_OFFICIAL, "ism_services": ism.ISM_PRESS_RELEASE}
 
 
-def test_wire_confirmation_survives_captcha_and_network_failure(monkeypatch):
-    event = ism.parse_ism_wire_release(
+@pytest.mark.parametrize("has_verified_date", [True, False])
+def test_disagreeing_official_sources_keep_verified_cache_or_annual_table(monkeypatch, has_verified_date):
+    table = """<table><tr><th>Month</th><th>Manufacturing PMI</th><th>Services PMI</th></tr>
+    <tr><td>December 2026</td><td>1</td><td>3</td></tr></table>"""
+    wire_event = ism.parse_ism_wire_release(
         release("Manufacturing", day="Wednesday, December 2, 2026"),
         kind="ism_manufacturing", url=ism.WIRE_ORIGIN + MFG,
     )
-    monkeypatch.setattr(macro, "get_text", lambda *_a, **_kw: "<form name='captcha_form'></form>")
-    monkeypatch.setattr(macro, "fetch_ism_press_releases", lambda *_a, **_kw: ([], ["wire unavailable"]))
+    monkeypatch.setattr(macro, "get_text", lambda *_a, **_kw: table)
+    monkeypatch.setattr(macro, "fetch_ism_press_releases", lambda *_a, **_kw: ([wire_event], []))
     with requests.Session() as session:
-        result = macro.fetch_macro_events(ism_only(), [event], session=session, now=NOW)
-    assert next(e for e in result.events if e.uid == event.uid) == event
+        result = macro.fetch_macro_events(
+            ism_only(), [wire_event] if has_verified_date else [], session=session, now=NOW,
+        )
+
+    event = next(event for event in result.events if event.uid == wire_event.uid)
+    assert event.start.day == (2 if has_verified_date else 1)
+    assert any("conflicting official sources" in msg and wire_event.uid in msg for msg in result.warnings)
+
+
+def test_official_cache_survives_captcha_and_wire_403(monkeypatch):
+    wire_event = ism.parse_ism_wire_release(
+        release("Manufacturing", day="Wednesday, December 2, 2026"),
+        kind="ism_manufacturing", url=ism.WIRE_ORIGIN + MFG,
+    )
+    config = ism_only()
+    table_event, = ism.parse_ism_schedule("""
+        <h3>2027 ISM PMI Reports Release Dates</h3>
+        <table><tr><th>Month</th><th>Manufacturing PMI</th><th>Services PMI</th></tr>
+        <tr><td>January</td><td>Tuesday, Jan. 5*</td><td></td></tr></table>
+    """, config)
+
+    def get(url, **_kwargs):
+        response = requests.Response()
+        response.url = url
+        if url == ism.ISM_URL:
+            response.status_code = 200
+            response._content = b"<form name='captcha_form'></form>"
+        else:
+            assert url == ism.ISM_WIRE_URL
+            response.status_code = 403
+            response.reason = "Forbidden"
+            response.url += "?token=not-for-logs"
+        return response
+
+    with requests.Session() as session:
+        monkeypatch.setattr(session, "get", get)
+        result = macro.fetch_macro_events(config, [wire_event, table_event], session=session, now=NOW)
+    by_uid = {event.uid: event for event in result.events}
+    assert by_uid[wire_event.uid] == wire_event
+    assert by_uid[table_event.uid] == table_event
     assert any("CAPTCHA" in msg for msg in result.warnings)
-    assert any("PR Newswire fallback incomplete" in msg for msg in result.warnings)
-    assert next(e for e in result.events if e.kind == "ism_services" and e.start.date() == date(2026, 12, 3)).description["Schedule Method"].startswith("Fallback:")
+    assert any("PR Newswire fallback incomplete" in msg and "403" in msg for msg in result.warnings)
+    assert any("ism_services uses estimated date 2026-12-03" in msg for msg in result.warnings)
+    assert all("not-for-logs" not in msg for msg in result.warnings)
+    assert by_uid["macro-US-ISM_SERVICES-2026-12@finance-calendar"].description["Schedule Method"].startswith("Fallback:")
+
+
+@pytest.mark.parametrize("source_valid, has_confirmed_date", [(True, False), (False, False), (True, True)])
+def test_syndicated_release_requires_provenance_and_preserves_confirmed_cache(monkeypatch, source_valid, has_confirmed_date):
+    archive = ism.ISM_SYNDICATION_ORIGIN + "/2026/12/01/"
+    page_two = archive + "page/2/"
+    article = archive + "manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report/"
+    original = ism.WIRE_ORIGIN + (MFG if source_valid else SVC)
+    pages = {
+        ism.ISM_URL: (200, "<form name='captcha_form'></form>"),
+        ism.ISM_WIRE_URL: (403, "Forbidden"),
+        archive: (200, f'<a class="next page-numbers" href="{page_two}">Next</a>'),
+        page_two: (200, f'<a href="{article}">Manufacturing PMI</a>'),
+        article: (200, f"""<main class="entry-content"><p><a href="{original}">View original</a></p>
+          <p>The next ISM Manufacturing PMI Report will be released at 10:00 a.m. ET on Tuesday, January 5, 2027.</p>
+          <p>SOURCE Institute for Supply Management</p></main>"""),
+    }
+
+    def get(url, **_kwargs):
+        response = requests.Response()
+        response.url = url
+        response.status_code, body = pages[url]
+        response._content = body.encode()
+        return response
+
+    config = ism_only()
+    config.macro["ism_services"] = False
+    previous = ism.parse_ism_wire_release(release("Manufacturing"), kind="ism_manufacturing", url=ism.WIRE_ORIGIN + MFG)
+    cached = [previous]
+    if has_confirmed_date:
+        cached.extend(ism.parse_ism_schedule("""
+            <table><tr><th>Month</th><th>Manufacturing PMI</th><th>Services PMI</th></tr>
+            <tr><td>January 2027</td><td>6</td><td></td></tr></table>
+        """, config))
+    now = datetime(2026, 12, 9, 12, tzinfo=timezone.utc)
+    with requests.Session() as session:
+        monkeypatch.setattr(session, "get", get)
+        result = macro.fetch_macro_events(config, cached, session=session, now=now)
+
+    january = next(e for e in result.events if e.uid == "macro-US-ISM_MANUFACTURING-2027-01@finance-calendar")
+    if has_confirmed_date:
+        assert january == cached[1]
+        assert any("syndicated report disagrees with confirmed cache" in msg for msg in result.warnings)
+    elif source_valid:
+        assert january.start.isoformat() == "2027-01-05T10:00:00-05:00"
+        assert january.source_url == article
+        assert january.description["Schedule Method"] == ism.ISM_SYNDICATED_RELEASE
+    else:
+        assert january.description["Schedule Method"].startswith("Fallback:")
+        assert any("matching PR Newswire link" in msg for msg in result.warnings)

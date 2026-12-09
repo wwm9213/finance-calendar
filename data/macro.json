@@ -1339,7 +1339,7 @@
       "description": {
         "Reference Period": "2027-02",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-02-01T10:30:00-05:00",
       "kind": "ism_manufacturing",
@@ -1357,7 +1357,7 @@
       "description": {
         "Reference Period": "2027-03",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-03-01T10:30:00-05:00",
       "kind": "ism_manufacturing",
@@ -1375,7 +1375,7 @@
       "description": {
         "Reference Period": "2027-04",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-04-01T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1393,7 +1393,7 @@
       "description": {
         "Reference Period": "2027-05",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-05-03T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1411,7 +1411,7 @@
       "description": {
         "Reference Period": "2027-06",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-06-01T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1429,7 +1429,7 @@
       "description": {
         "Reference Period": "2027-07",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-07-01T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1447,7 +1447,7 @@
       "description": {
         "Reference Period": "2027-08",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-08-02T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1465,7 +1465,7 @@
       "description": {
         "Reference Period": "2027-09",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-09-01T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1483,7 +1483,7 @@
       "description": {
         "Reference Period": "2027-10",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-10-01T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1501,7 +1501,7 @@
       "description": {
         "Reference Period": "2027-11",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-11-01T10:30:00-04:00",
       "kind": "ism_manufacturing",
@@ -1519,7 +1519,7 @@
       "description": {
         "Reference Period": "2027-12",
         "Release": "ISM Manufacturing PMI Report",
-        "Schedule Method": "Fallback: ISM first-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-12-01T10:30:00-05:00",
       "kind": "ism_manufacturing",
@@ -1591,7 +1591,7 @@
       "description": {
         "Reference Period": "2027-02",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-02-03T10:30:00-05:00",
       "kind": "ism_services",
@@ -1609,7 +1609,7 @@
       "description": {
         "Reference Period": "2027-03",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-03-03T10:30:00-05:00",
       "kind": "ism_services",
@@ -1627,7 +1627,7 @@
       "description": {
         "Reference Period": "2027-04",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-04-05T10:30:00-04:00",
       "kind": "ism_services",
@@ -1645,7 +1645,7 @@
       "description": {
         "Reference Period": "2027-05",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-05-05T10:30:00-04:00",
       "kind": "ism_services",
@@ -1663,7 +1663,7 @@
       "description": {
         "Reference Period": "2027-06",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-06-03T10:30:00-04:00",
       "kind": "ism_services",
@@ -1681,7 +1681,7 @@
       "description": {
         "Reference Period": "2027-07",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-07-06T10:30:00-04:00",
       "kind": "ism_services",
@@ -1699,7 +1699,7 @@
       "description": {
         "Reference Period": "2027-08",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-08-04T10:30:00-04:00",
       "kind": "ism_services",
@@ -1717,7 +1717,7 @@
       "description": {
         "Reference Period": "2027-09",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-09-03T10:30:00-04:00",
       "kind": "ism_services",
@@ -1735,7 +1735,7 @@
       "description": {
         "Reference Period": "2027-10",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-10-05T10:30:00-04:00",
       "kind": "ism_services",
@@ -1753,7 +1753,7 @@
       "description": {
         "Reference Period": "2027-11",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-11-03T10:30:00-04:00",
       "kind": "ism_services",
@@ -1771,7 +1771,7 @@
       "description": {
         "Reference Period": "2027-12",
         "Release": "ISM Services PMI Report",
-        "Schedule Method": "Fallback: ISM third-business-day rule"
+        "Schedule Method": "Official ISM release table"
       },
       "end": "2027-12-03T10:30:00-05:00",
       "kind": "ism_services",

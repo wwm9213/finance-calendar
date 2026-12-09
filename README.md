@@ -156,7 +156,7 @@ python -m src.main --today 2026-09-15 --offline
 | PCE/Core PCE、GDP | [BEA Release Schedule](https://www.bea.gov/news/schedule) | BEA 官方发布日程，直接给出日期、时间和参考期。 |
 | Retail Sales | [U.S. Census Bureau Release Schedule](https://www.census.gov/retail/release_schedule.html) | Census 官方 Advance Monthly Retail Trade 日程。 |
 | FOMC 会议、利率决议、纪要 | [Federal Reserve FOMC Calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) | 会议日期来自美联储。未正式列出纪要发布日期时，按美联储公布的“通常在决议后三周发布”政策生成，并在 Description 标明方法。 |
-| ISM Manufacturing / Services PMI | [ISM 官方年度表](https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/)及 [ISM 在 PR Newswire 发布的月报](https://www.prnewswire.com/news/institute-for-supply-management/) | 年度表缺失时，读取月报正文中明确预告的下一次发布日期。已核实日期优先，尚未公布的月份使用工作日规则并标为推算。 |
+| ISM Manufacturing / Services PMI | [ISM 官方年度表](https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/)及 [ISM 在 PR Newswire 发布的月报](https://www.prnewswire.com/news/institute-for-supply-management/) | 年度表和发行方月报互相核对。两个入口均未确认近期日程时，从 [Health Technology Net](https://healthtechnologynet.com/) 按已确认的上次发布日期查找转载，核对 ISM 署名和原稿链接后读取明确预告的下一次日期。缺少已确认日期时才使用工作日推算。 |
 | Initial Jobless Claims | [U.S. Department of Labor ETA](https://www.dol.gov/newsroom/releases/eta) | DOL 没有稳定的未来日期机器接口。当前按其正常周四 08:30 ET 发布惯例生成，周四为联邦假日时前移一天；属于“规则生成”，不是逐期官方确认。 |
 | 自选股财报 | [Yahoo Finance](https://finance.yahoo.com/) via `yfinance` | 免费、无需 Key，适合逐股票更新日期、公司名及可得的 EPS/营收预估；每个股票独立失败和回退。 |
 | NYSE 休市与提前收市 | [`pandas-market-calendars`](https://github.com/rsheftel/pandas_market_calendars) 的 NYSE calendar | 库包含 NYSE 节假日、observed holiday 和 special close 规则；事件 Description 链接 [NYSE Hours & Calendars](https://www.nyse.com/markets/hours-calendars) 便于复核。 |
@@ -181,6 +181,19 @@ python -m src.refresh_bls_cache
 git diff -- data/macro.json
 ```
 
+ISM 上游不可达时，可以保存最新的官方年表 HTML 或 PR Newswire 上的 ISM 月报 HTML，在本地导入。先核对页面日期和来源，再选择对应命令。年表导入处理配置窗口内的未来日期，月报导入只接受未来 45 天内明确预告的一条日期。导入保留 UID、其他宏观事件及未出现在文件里的缓存记录。
+
+```bash
+python -m src.refresh_ism_cache --annual-html /path/to/ism-calendar.html
+# 或导入一份 ISM 月报
+python -m src.refresh_ism_cache --press-html /path/to/ism-press-release.html
+git diff -- data/macro.json
+python -m src.main --offline
+python -m src.validate dist
+```
+
+自动刷新在两份官方资料给出冲突日期时记录两边的时间，优先保留已有的已确认日期，无缓存时沿用年表。核实改期后可用上面的导入命令修正。未来 45 天内仍靠推算的 PMI 会在生成日志中标出。
+
 ## ICS 与 UID 设计
 
 - 使用 `icalendar` 生成 RFC 5545 内容，并用独立校验器回读。
@@ -202,7 +215,7 @@ GitHub Pages 通常会为 `.ics` 返回可用的静态文件响应。即使服�
 
 ## 已知限制
 
-1. BLS 和 ISM 可能阻止 GitHub runner。BLS 全部不可达时无法自动得知临时改期，请查看 Actions 日志并从可访问 BLS 的网络刷新快照。ISM 月报只确认下一次日程，不把远期推算日期标为官宣。
+1. BLS 和 ISM 可能阻止 GitHub runner。BLS 全部不可达时请查看 Actions 日志并从可访问 BLS 的网络刷新快照。ISM 月报及转载仅确认下一次日程，新年度日程仍依赖官方年表或其本地快照。
 2. 初请失业金的未来日期是按官方发布惯例生成，临时改期可能在下一次人工/数据源确认前不准确。
 3. Yahoo/Nasdaq 展示的财报日期常是基于历史规律的预计日期，并非公司 IR 的最终承诺；项目每天重抓并保留稳定 UID。Yahoo 未提供可靠时段时使用全天 `[TAS]`。
 4. Yahoo 当前接口不总是返回 fiscal quarter。缺失时 Description 会明确标记为按财报日期推导的 calendar-quarter fallback，不冒充公司财季。

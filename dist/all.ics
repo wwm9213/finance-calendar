@@ -852,11 +852,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-02@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 02\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-02-01 10:00 EST\n北京时间: 2027-02-01 23:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 02\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 2-01 10:00 EST\n北京时间: 2027-02-01 23:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -900,11 +900,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-02@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 02\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-02-03 10:00 EST\n北京时间: 2027-02-03 23:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 02\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 2-03 10:00 EST\n北京时间: 2027-02-03 23:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1135,11 +1135,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-03@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 03\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-03-01 10:00 EST\n北京时间: 2027-03-01 23:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 03\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 3-01 10:00 EST\n北京时间: 2027-03-01 23:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1151,11 +1151,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-03@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 03\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-03-03 10:00 EST\n北京时间: 2027-03-03 23:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 03\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 3-03 10:00 EST\n北京时间: 2027-03-03 23:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1382,11 +1382,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-04@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 04\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-04-01 10:00 EDT\n北京时间: 2027-04-01 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 04\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 4-01 10:00 EDT\n北京时间: 2027-04-01 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1426,11 +1426,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-04@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 04\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-04-05 10:00 EDT\n北京时间: 2027-04-05 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 04\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 4-05 10:00 EDT\n北京时间: 2027-04-05 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1555,11 +1555,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-05@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 05\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-05-03 10:00 EDT\n北京时间: 2027-05-03 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 05\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 5-03 10:00 EDT\n北京时间: 2027-05-03 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1571,11 +1571,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-05@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 05\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-05-05 10:00 EDT\n北京时间: 2027-05-05 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 05\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 5-05 10:00 EDT\n北京时间: 2027-05-05 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1714,11 +1714,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-06@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 06\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-06-01 10:00 EDT\n北京时间: 2027-06-01 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 06\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 6-01 10:00 EDT\n北京时间: 2027-06-01 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1730,11 +1730,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-06@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 06\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-06-03 10:00 EDT\n北京时间: 2027-06-03 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 06\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 6-03 10:00 EDT\n北京时间: 2027-06-03 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1916,11 +1916,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-07@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 07\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-07-01 10:00 EDT\n北京时间: 2027-07-01 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 07\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 7-01 10:00 EDT\n北京时间: 2027-07-01 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -1974,11 +1974,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-07@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 07\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-07-06 10:00 EDT\n北京时间: 2027-07-06 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 07\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 7-06 10:00 EDT\n北京时间: 2027-07-06 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2088,11 +2088,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-08@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 08\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-08-02 10:00 EDT\n北京时间: 2027-08-02 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 08\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 8-02 10:00 EDT\n北京时间: 2027-08-02 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2104,11 +2104,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-08@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 08\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-08-04 10:00 EDT\n北京时间: 2027-08-04 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 08\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 8-04 10:00 EDT\n北京时间: 2027-08-04 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2233,11 +2233,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-09@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 09\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-09-01 10:00 EDT\n北京时间: 2027-09-01 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 09\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 9-01 10:00 EDT\n北京时间: 2027-09-01 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2277,11 +2277,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-09@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 09\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-09-03 10:00 EDT\n北京时间: 2027-09-03 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 09\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-0
+ 9-03 10:00 EDT\n北京时间: 2027-09-03 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2420,11 +2420,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-10@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 10\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-10-01 10:00 EDT\n北京时间: 2027-10-01 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 10\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-1
+ 0-01 10:00 EDT\n北京时间: 2027-10-01 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2436,11 +2436,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-10@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 10\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-10-05 10:00 EDT\n北京时间: 2027-10-05 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 10\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-1
+ 0-05 10:00 EDT\n北京时间: 2027-10-05 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2593,11 +2593,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-11@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 11\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-11-01 10:00 EDT\n北京时间: 2027-11-01 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 11\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-1
+ 1-01 10:00 EDT\n北京时间: 2027-11-01 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2609,11 +2609,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-11@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 11\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-11-03 10:00 EDT\n北京时间: 2027-11-03 22:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 11\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-1
+ 1-03 10:00 EDT\n北京时间: 2027-11-03 22:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2795,11 +2795,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_MANUFACTURING-2027-12@finance-calendar
 CATEGORIES:MACRO,ISM_MANUFACTURING
 DESCRIPTION:发布项目: ISM 制造业 PMI 报告\n数据所属期: 2027-
- 12\n日期确定方式: 备用规则：ISM 每月第一个工作日\n美
- 国东部时间: 2027-12-01 10:00 EST\n北京时间: 2027-12-01 23:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 12\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-1
+ 2-01 10:00 EST\n北京时间: 2027-12-01 23:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
@@ -2839,11 +2839,11 @@ DTSTAMP:20261207T074304Z
 UID:macro-US-ISM_SERVICES-2027-12@finance-calendar
 CATEGORIES:MACRO,ISM_SERVICES
 DESCRIPTION:发布项目: ISM 服务业 PMI 报告\n数据所属期: 2027-
- 12\n日期确定方式: 备用规则：ISM 每月第三个工作日\n美
- 国东部时间: 2027-12-03 10:00 EST\n北京时间: 2027-12-03 23:00\n来
- 源: 美国供应管理协会（ISM）\n来源链接: https://www.ismworld
- .org/supply-management-news-and-reports/reports/rob-report-calendar/\n最
- 后更新: 2026-12-07T07:43:04+00:00
+ 12\n日期确定方式: ISM 官方发布日程\n美国东部时间: 2027-1
+ 2-03 10:00 EST\n北京时间: 2027-12-03 23:00\n来源: 美国供应管理
+ 协会（ISM）\n来源链接: https://www.ismworld.org/supply-management-
+ news-and-reports/reports/rob-report-calendar/\n最后更新: 2026-12-07T07
+ :43:04+00:00
 URL:https://www.ismworld.org/supply-management-news-and-reports/reports/ro
  b-report-calendar/
 END:VEVENT
