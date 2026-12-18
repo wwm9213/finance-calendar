@@ -2636,23 +2636,6 @@
       "all_day": false,
       "category": "macro",
       "description": {
-        "Reference Period": "2026-10",
-        "Release": "Advance Monthly Retail Trade Report, October 2026"
-      },
-      "end": "2026-11-17T09:00:00-05:00",
-      "kind": "retail_sales",
-      "metadata": {},
-      "scope": "macro:census",
-      "source": "U.S. Census Bureau",
-      "source_url": "https://www.census.gov/retail/release_schedule.html",
-      "start": "2026-11-17T08:30:00-05:00",
-      "summary": "🇺🇸 美国零售销售",
-      "uid": "macro-US-RETAIL_SALES-2026-10@finance-calendar"
-    },
-    {
-      "all_day": false,
-      "category": "macro",
-      "description": {
         "Reference Period": "2026-11",
         "Release": "Advance Monthly Retail Trade Report, November 2026"
       },
@@ -3105,6 +3088,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2027-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-17T05:33:11+00:00",
+  "updated_at": "2026-12-18T04:58:08+00:00",
   "version": 1
 }
