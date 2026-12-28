@@ -1480,6 +1480,24 @@
       "all_day": false,
       "category": "macro",
       "description": {
+        "Reference Period": "2028-02",
+        "Release": "ISM Manufacturing PMI Report",
+        "Schedule Method": "Fallback: ISM first-business-day rule"
+      },
+      "end": "2028-02-01T10:30:00-05:00",
+      "kind": "ism_manufacturing",
+      "metadata": {},
+      "scope": "macro:ism",
+      "source": "Institute for Supply Management (ISM)",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/",
+      "start": "2028-02-01T10:00:00-05:00",
+      "summary": "🇺🇸 ISM 制造业 PMI",
+      "uid": "macro-US-ISM_MANUFACTURING-2028-02@finance-calendar"
+    },
+    {
+      "all_day": false,
+      "category": "macro",
+      "description": {
         "Reference Period": "2026-12",
         "Release": "ISM Services PMI Report",
         "Schedule Method": "Official ISM press release via PR Newswire"
@@ -3050,6 +3068,6 @@
       "uid": "macro-US-UNEMPLOYMENT-2027-11@finance-calendar"
     }
   ],
-  "updated_at": "2026-12-26T05:33:44+00:00",
+  "updated_at": "2026-12-28T05:53:15+00:00",
   "version": 1
 }
